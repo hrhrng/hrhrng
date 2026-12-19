@@ -11,21 +11,21 @@ Formal verification kernels, isolated agent sandboxes, and executable AI benchma
 
 ### Formal Verification & AI Evaluation
 
-| Project | Description | Stack |
-| :-- | :-- | :-- |
-| **[ilvm](https://github.com/hrhrng/ilvm)** | Pure, zero-I/O formal state-machine verification kernel and intent compiler (bounded BFS, AST/CFG+CEGAR, zero-sorry Lean 4 proofs, zero-dependency Python/TypeScript/Rust codegen) | Rust |
-| **[false-oracles](https://github.com/hrhrng/false-oracles)** | Deterministic formal auditing of 14 frontier executable AI benchmarks, 21,091 published trajectories, and synthetic RLVR generators ([Web Paper & PDF](https://hrhrng.github.io/false-oracles/)) | Python |
-| **[fvdd-skill](https://github.com/hrhrng/fvdd-skill)** | Language-agnostic agent skill for Formal-Verification-Driven Design (Sans-I/O architecture and orthogonal CI verification gates) | Shell / Spec |
+| Project | Description |
+| :-- | :-- |
+| **[ilvm](https://github.com/hrhrng/ilvm)** | Pure, zero-I/O formal state-machine verification kernel and intent compiler (bounded BFS, AST/CFG+CEGAR, zero-sorry Lean 4 proofs, zero-dependency Python/TypeScript/Rust codegen) |
+| **[false-oracles](https://github.com/hrhrng/false-oracles)** | Deterministic formal auditing of 14 frontier executable AI benchmarks, 21,091 published trajectories, and synthetic RLVR generators ([Web Paper & PDF](https://hrhrng.github.io/false-oracles/)) |
+| **[fvdd-skill](https://github.com/hrhrng/fvdd-skill)** | Language-agnostic agent skill for Formal-Verification-Driven Design (Sans-I/O architecture and orthogonal CI verification gates) |
 
 ### Agent Infrastructure (`openma-ai`)
 
 | Project | Description | Stack |
 | :-- | :-- | :-- |
-| **[OpenMA](https://github.com/openma-ai/open-managed-agents)** | Open-source, self-hostable managed-agent runtime handling sessions, execution, and recovery across harnesses and clouds | TypeScript |
-| **[Mabox](https://github.com/openma-ai/mabox)** | Cloud-first, strongly isolated sandbox primitives for rollouts and durable agent services | Rust |
-| **[Martty](https://github.com/openma-ai/Martty)** | Native ACP terminal client and plugin-driven TUI | Rust |
-| **[DeepSeek Harness ACP](https://github.com/openma-ai/deepseek-harness-acp)** | Agent Client Protocol (ACP) server implementation for DeepSeek Harness | TypeScript |
-| **[Backchat](https://github.com/openma-ai/backchat)** | Local-first desktop workspace for ACP agents | TypeScript |
+| **[OpenMA](https://github.com/openma-ai/open-managed-agents)** | Open-source, self-hostable managed-agent runtime handling sessions, execution, and recovery across harnesses and clouds |
+| **[Mabox](https://github.com/openma-ai/mabox)** | Cloud-first, strongly isolated sandbox primitives for rollouts and durable agent services |
+| **[Martty](https://github.com/openma-ai/Martty)** | Native ACP terminal client and plugin-driven TUI |
+| **[DeepSeek Harness ACP](https://github.com/openma-ai/deepseek-harness-acp)** | Agent Client Protocol (ACP) server implementation for DeepSeek Harness |
+| **[Backchat](https://github.com/openma-ai/backchat)** | Local-first desktop workspace for ACP agents |
 
 ## Selected Upstream Contributions
 
