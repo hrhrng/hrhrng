@@ -19,8 +19,8 @@ Formal verification kernels, isolated agent sandboxes, and executable AI benchma
 
 ### Agent Infrastructure (`openma-ai`)
 
-| Project | Description | Stack |
-| :-- | :-- | :-- |
+| Project | Description |
+| :-- | :-- |
 | **[OpenMA](https://github.com/openma-ai/open-managed-agents)** | Open-source, self-hostable managed-agent runtime handling sessions, execution, and recovery across harnesses and clouds |
 | **[Mabox](https://github.com/openma-ai/mabox)** | Cloud-first, strongly isolated sandbox primitives for rollouts and durable agent services |
 | **[Martty](https://github.com/openma-ai/Martty)** | Native ACP terminal client and plugin-driven TUI |
