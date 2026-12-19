@@ -1,4 +1,4 @@
-# Yang Xiao (`hrhrng`)
+# BoAI
 
 Formal verification kernels, isolated agent sandboxes, and executable AI benchmarks.
 
